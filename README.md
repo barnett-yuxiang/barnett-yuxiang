@@ -3,7 +3,7 @@
 ### ⚡ Fun Fact
 
 ```
-2027 → ?
+2027 → Persistent Multimodal Agent, ≧ 24h
 2026 → Building the Harness, Running the Loop
 2025 → From Vibe Coding to Agentic Engineering
 2024 → Better Dev, AI-driven SWE 3.x
